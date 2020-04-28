@@ -60,7 +60,7 @@
 
 Кожен файл книжки зберігається у filename.txt в форматі plaintext. Оригінальні тексти книг завантажуються та обробляються API-обгорткою Project Gutenberg.
 
-Приклад отримання книг з Project Gutenberg, пошуку метаданих на Goodreads та збереження інформації у json-файл знаходиться в [example/datastructure_test.py](https://github.com/LastGenius-edu/homeworks_project/tree/master/examples/datastructure_test.py)
+Приклад отримання книг з Project Gutenberg, пошуку метаданих на Goodreads та збереження інформації у json-файл знаходиться в [https://github.com/LastGenius-edu/homeworks_project/tree/master/examples/datastructure_test.py example/datastructure_test.py]
 
 ===Опис можливостей модулів, пакунків модулів, бібліотек, які будуть використовуватися для роботи з даними у програмі, що проектується===
 
