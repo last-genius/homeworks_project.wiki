@@ -22,7 +22,7 @@
 4. Розробити приклад (приклади) використанням
 реалізації абстрактного типу даних.
 
-Приклад використання абстрактного типу можна знайти в [https://github.com/LastGenius-edu/homeworks_project/tree/master/examples/library_test.py examples/library_test.py])
+Приклад використання абстрактного типу можна знайти в [https://github.com/LastGenius-edu/homeworks_project/tree/master/examples/library_test.py examples/library_test.py]
 
 5. Діаграма класів для наступної реалізації
 необхідної структури даних та абстрактних типів даних
