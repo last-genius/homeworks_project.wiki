@@ -28,3 +28,5 @@
  
 5. Діаграма класів для наступної реалізації
 необхідної структури даних та абстрактних типів даних
+
+[[https://github.com/LastGenius-edu/homeworks_project/blob/master/docs/class_diagram.png]]
