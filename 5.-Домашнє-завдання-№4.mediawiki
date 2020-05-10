@@ -4,3 +4,5 @@
 Модуль реалізації абстрактного типу даних Library знаходиться в [https://github.com/LastGenius-edu/homeworks_project/tree/master/modules/library.py modules/library.py]
 
 Модулі програми для проведення дослідження знаходяться в [https://github.com/LastGenius-edu/homeworks_project/tree/master/modules/book_analyzer.py modules/book_analyzer.py] та в [https://github.com/LastGenius-edu/homeworks_project/tree/master/modules/book_downloader.py modules/book_downloader.py]
+
+Опис програми для виконання дослідження - [https://github.com/LastGenius-edu/homeworks_project/tree/master/modules/README.md modules/README.md]
