@@ -50,8 +50,13 @@
 * generate_dispersion_plot(text) - генерує графік використання 10 найпопулярніших слів протягом книги.
 
 [[https://github.com/LastGenius-edu/homeworks_project/blob/master/docs/distribution_example.png]]
-(Приклад використання топ-10 слів в "Мобі Діку"
+(Приклад використання топ-10 слів в "Мобі Діку")
 ----
+
+* generate_name_dispersion_plot(text) - генерує два графіки використань імен протягом книжки - чоловічих та жіночих героїв.
+
+[[https://github.com/LastGenius-edu/homeworks_project/blob/master/docs/femalenames_example.png]]
+[[https://github.com/LastGenius-edu/homeworks_project/blob/master/docs/malenames_example.png]]
 
 * generate_webpage() - генерує веб-сторінку з результатами досліджень.
 
