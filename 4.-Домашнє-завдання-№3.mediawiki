@@ -57,6 +57,8 @@
 
 [[https://github.com/LastGenius-edu/homeworks_project/blob/master/docs/femalenames_example.png]]
 [[https://github.com/LastGenius-edu/homeworks_project/blob/master/docs/malenames_example.png]]
+(Приклади використання жіночих та чоловічих імен в The Call of The Wild Джека Лондона та Moby Dick)
+----
 
 * generate_webpage() - генерує веб-сторінку з результатами досліджень.
 
